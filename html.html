@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine's Invitation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            width: 360px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #e63946;
+            margin-top: 10px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #333;
+        }
+
+        .gif {
+            width: 200px;
+            border-radius: 12px;
+        }
+
+        .heart {
+            font-size: 35px;
+            animation: beat 1s infinite;
+        }
+
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 25px;
+            background-color: #e63946;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #d62828;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img 
+            src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3R5aG91NGR6aDlpNnJ0ZmZ6aWg4M3Q5dXJ5Y2Z4ZW5td29hYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0MYyDa8S9ghzNebm/giphy.gif" 
+            alt="Cute Valentine Gif"
+            class="gif"
+        >
+
+        <div class="heart">❤️</div>
+        <h1>Be My Valentine?</h1>
+        <p>
+            Hi! 💕<br>
+            Would you like to spend this Valentine’s Day with me?<br>
+        
+        </p>
+
+        <button onclick="alert('Yay! Happy Valentine’s Day ❤️')">
+            Yes 💘
+        </button>
+    </div>
+
+</body>
+</html>
